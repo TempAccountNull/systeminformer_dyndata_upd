@@ -4605,6 +4605,8 @@
     <data arch="amd64" version="10.0.26100.1876" file="ntoskrnl.exe" hash="43465f9f40be522a8cbe5b710c84a75d63ca306c2eed0329663404de8c5b2c99" timestamp="0xd73ea3bd" size="0x144f000" sha256="43465f9f40be522a8cbe5b710c84a75d63ca306c2eed0329663404de8c5b2c99">1516</data>
     <data arch="amd64" version="10.0.26100.4480" file="ntoskrnl.exe" hash="d7d6cad34746729ca79ded147d157cf13e9f072cf08f6ad8f67eb5dc90854c4b" timestamp="0x71112ce3" size="0x1450000" sha256="d7d6cad34746729ca79ded147d157cf13e9f072cf08f6ad8f67eb5dc90854c4b">3454</data>
     <data arch="amd64" version="10.0.26100.8968" file="ntoskrnl.exe" hash="f9e6cef7987c5b23d71ca298756b07bba447b9935683708a926f286eea00f29e" timestamp="0xb1aa9ad8" size="0x1450000" sha256="f9e6cef7987c5b23d71ca298756b07bba447b9935683708a926f286eea00f29e">3455</data>
+    <data arch="amd64" version="10.0.26100.10280" file="ntkrla57.exe" hash="918b4251d6542b8d92acab7492c73981c60674a146b9c663bda8e63cbe28fc22" timestamp="0x698b505e" size="0x0124a000" added="2026-12-18T06:08:59Z" sha256="918b4251d6542b8d92acab7492c73981c60674a146b9c663bda8e63cbe28fc22">3456</data>
+    <data arch="arm64" version="10.0.26100.10280" file="ntoskrnl.exe" hash="0ffa17307742d719da6c0447fd93e145ee679ccad3eab82d123a4dedecffdcc5" timestamp="0x08d9f376" size="0x0124a000" added="2026-12-18T06:08:59Z" sha256="0ffa17307742d719da6c0447fd93e145ee679ccad3eab82d123a4dedecffdcc5">3457</data>
     <fields id="1">
         <field value="0x0018" name="EgeGuid" />
         <field value="0x0418" name="EpObjectTable" />
@@ -184335,5 +184337,109 @@
         <field value="0x7d2bc0" name="CmpEnumerateCallback" />
         <field value="0xefeee0" name="ExpFirmwareTableResource" />
         <field value="0xefef50" name="ExpFirmwareTableProviderListHead" />
+    </fields>
+    <fields id="3456">
+        <field value="0x0028" name="EgeGuid" />
+        <field value="0x0300" name="EpObjectTable" />
+        <field value="0x0020" name="EreGuidEntry" />
+        <field value="0x0030" name="HtHandleContentionEvent" />
+        <field value="0x0010" name="OtName" />
+        <field value="0x0028" name="OtIndex" />
+        <field value="0x00b8" name="OtTypeLock" />
+        <field value="0x00c8" name="OtCallbackList" />
+        <field value="0x000b" name="ObDecodeShift" />
+        <field value="0x0008" name="ObAttributesShift" />
+        <field value="0x0010" name="AlpcCommunicationInfo" />
+        <field value="0x0018" name="AlpcOwnerProcess" />
+        <field value="0x0000" name="AlpcConnectionPort" />
+        <field value="0x0008" name="AlpcServerCommunicationPort" />
+        <field value="0x0010" name="AlpcClientCommunicationPort" />
+        <field value="0x0028" name="AlpcHandleTable" />
+        <field value="0x0008" name="AlpcHandleTableLock" />
+        <field value="0x0100" name="AlpcAttributes" />
+        <field value="0x0000" name="AlpcAttributesFlags" />
+        <field value="0x0038" name="AlpcPortContext" />
+        <field value="0x0160" name="AlpcPortObjectLock" />
+        <field value="0x0190" name="AlpcSequenceNo" />
+        <field value="0x01a0" name="AlpcState" />
+        <field value="0x0028" name="KtInitialStack" />
+        <field value="0x0030" name="KtStackLimit" />
+        <field value="0x0038" name="KtStackBase" />
+        <field value="0x0058" name="KtKernelStack" />
+        <field value="0x0380" name="KtReadOperationCount" />
+        <field value="0x0388" name="KtWriteOperationCount" />
+        <field value="0x0390" name="KtOtherOperationCount" />
+        <field value="0x0398" name="KtReadTransferCount" />
+        <field value="0x03a0" name="KtWriteTransferCount" />
+        <field value="0x03a8" name="KtOtherTransferCount" />
+        <field value="0x0028" name="MmSectionControlArea" />
+        <field value="0x0008" name="MmControlAreaListHead" />
+        <field value="0x0048" name="MmControlAreaLock" />
+        <field value="0x02a8" name="EpSectionObject" />
+        <field value="0x05fa" name="EpProtection" />
+        <field value="0x02b8" name="EpCookie" />
+        <field value="0x0fad" name="EpBreakOnTermination" />
+        <field value="0x0028" name="KpDirectoryTableBase" />
+        <field value="0xd065a0" name="PspCreateProcessNotifyRoutine" />
+        <field value="0xd061a0" name="PspLoadImageNotifyRoutine" />
+        <field value="0xd063a0" name="PspCreateThreadNotifyRoutine" />
+        <field value="0x20ff50" name="ExReferenceCallBackBlock" />
+        <field value="0x245090" name="ExDereferenceCallBackBlock" />
+        <field value="0x89ff70" name="PspEnumerateCallback" />
+        <field value="0x986e30" name="CmpEnumerateCallback" />
+        <field value="0xcff3a0" name="ExpFirmwareTableResource" />
+        <field value="0xcff380" name="ExpFirmwareTableProviderListHead" />
+    </fields>
+    <fields id="3457">
+        <field value="0x0028" name="EgeGuid" />
+        <field value="0x02f0" name="EpObjectTable" />
+        <field value="0x0020" name="EreGuidEntry" />
+        <field value="0x0030" name="HtHandleContentionEvent" />
+        <field value="0x0010" name="OtName" />
+        <field value="0x0028" name="OtIndex" />
+        <field value="0x00b8" name="OtTypeLock" />
+        <field value="0x00c8" name="OtCallbackList" />
+        <field value="0x0014" name="ObDecodeShift" />
+        <field value="0x0011" name="ObAttributesShift" />
+        <field value="0x0010" name="AlpcCommunicationInfo" />
+        <field value="0x0018" name="AlpcOwnerProcess" />
+        <field value="0x0000" name="AlpcConnectionPort" />
+        <field value="0x0008" name="AlpcServerCommunicationPort" />
+        <field value="0x0010" name="AlpcClientCommunicationPort" />
+        <field value="0x0028" name="AlpcHandleTable" />
+        <field value="0x0008" name="AlpcHandleTableLock" />
+        <field value="0x0100" name="AlpcAttributes" />
+        <field value="0x0000" name="AlpcAttributesFlags" />
+        <field value="0x0038" name="AlpcPortContext" />
+        <field value="0x0160" name="AlpcPortObjectLock" />
+        <field value="0x0190" name="AlpcSequenceNo" />
+        <field value="0x01a0" name="AlpcState" />
+        <field value="0x0028" name="KtInitialStack" />
+        <field value="0x0030" name="KtStackLimit" />
+        <field value="0x0038" name="KtStackBase" />
+        <field value="0x0058" name="KtKernelStack" />
+        <field value="0x03a0" name="KtReadOperationCount" />
+        <field value="0x03a8" name="KtWriteOperationCount" />
+        <field value="0x03b0" name="KtOtherOperationCount" />
+        <field value="0x03b8" name="KtReadTransferCount" />
+        <field value="0x03c0" name="KtWriteTransferCount" />
+        <field value="0x03c8" name="KtOtherTransferCount" />
+        <field value="0x0028" name="MmSectionControlArea" />
+        <field value="0x0008" name="MmControlAreaListHead" />
+        <field value="0x0048" name="MmControlAreaLock" />
+        <field value="0x0298" name="EpSectionObject" />
+        <field value="0x06ba" name="EpProtection" />
+        <field value="0x02a8" name="EpCookie" />
+        <field value="0x0f2d" name="EpBreakOnTermination" />
+        <field value="0x0028" name="KpDirectoryTableBase" />
+        <field value="0xd7bdc0" name="PspCreateProcessNotifyRoutine" />
+        <field value="0xd7b9c0" name="PspLoadImageNotifyRoutine" />
+        <field value="0xd7bbc0" name="PspCreateThreadNotifyRoutine" />
+        <field value="0x36b530" name="ExReferenceCallBackBlock" />
+        <field value="0x36b020" name="ExDereferenceCallBackBlock" />
+        <field value="0x747b60" name="PspEnumerateCallback" />
+        <field value="0x7ba7b0" name="CmpEnumerateCallback" />
+        <field value="0xd74b20" name="ExpFirmwareTableResource" />
+        <field value="0xd74b10" name="ExpFirmwareTableProviderListHead" />
     </fields>
 </dyn>
